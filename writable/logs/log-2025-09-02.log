@@ -1,0 +1,316 @@
+CRITICAL - 2025-09-02 14:51:03 --> Undefined array key "cod_muni"
+in APPPATH\Views\ciudadanos.php on line 132.
+ 1 APPPATH\Views\ciudadanos.php(132): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cod_muni"', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\ciudadanos.php', 132)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\ciudadanos.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('ciudadanos', [], true)
+ 5 APPPATH\Controllers\ControladorCiudadanos.php(11): view('ciudadanos', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorCiudadanos->verCiudadanos()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorCiudadanos))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-02 14:51:11 --> mysqli_sql_exception: Table 'proyectorenap.vw_deptos_regiones' doesn't exist in C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\xampp\htdocs\proyectos\renap\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\proyectos\renap\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\proyectos\renap\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\proyectos\renap\app\Controllers\ControladorDepartamentos.php(12): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(932): App\Controllers\ControladorDepartamentos->cargarDepartamentos()
+#8 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorDepartamentos))
+#9 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\proyectos\renap\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2025-09-02 14:51:11 --> Table 'proyectorenap.vw_deptos_regiones' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *
+FROM `vw_deptos_regiones`
+ORDER BY `cod_depto`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `vw_deptos_regiones`
+ORDER BY `cod_depto`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `vw_deptos_regiones`
+ORDER BY `cod_depto`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `vw_deptos_regiones`
+ORDER BY `cod_depto`', [], false)
+ 5 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\ControladorDepartamentos.php(12): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorDepartamentos->cargarDepartamentos()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorDepartamentos))
+10 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-02 14:51:29 --> Undefined array key "nombre_municipio"
+in APPPATH\Views\municipios.php on line 84.
+ 1 APPPATH\Views\municipios.php(84): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nombre_municipio"', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\municipios.php', 84)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\municipios.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('municipios', [], true)
+ 5 APPPATH\Controllers\ControladorMunicipios.php(11): view('municipios', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorMunicipios->verMunicipios()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorMunicipios))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-02 14:51:37 --> Undefined array key "cod_muni"
+in APPPATH\Views\ciudadanos.php on line 132.
+ 1 APPPATH\Views\ciudadanos.php(132): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cod_muni"', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\ciudadanos.php', 132)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\ciudadanos.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('ciudadanos', [], true)
+ 5 APPPATH\Controllers\ControladorCiudadanos.php(11): view('ciudadanos', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorCiudadanos->verCiudadanos()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorCiudadanos))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-02 14:55:22 --> mysqli_sql_exception: Table 'proyectorenap.vw_deptos_regiones' doesn't exist in C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\xampp\htdocs\proyectos\renap\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\proyectos\renap\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\proyectos\renap\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\proyectos\renap\app\Controllers\ControladorDepartamentos.php(12): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(932): App\Controllers\ControladorDepartamentos->cargarDepartamentos()
+#8 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorDepartamentos))
+#9 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\proyectos\renap\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2025-09-02 14:55:22 --> Table 'proyectorenap.vw_deptos_regiones' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *
+FROM `vw_deptos_regiones`
+ORDER BY `cod_depto`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `vw_deptos_regiones`
+ORDER BY `cod_depto`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `vw_deptos_regiones`
+ORDER BY `cod_depto`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `vw_deptos_regiones`
+ORDER BY `cod_depto`', [], false)
+ 5 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\ControladorDepartamentos.php(12): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorDepartamentos->cargarDepartamentos()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorDepartamentos))
+10 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-02 16:10:08 --> mysqli_sql_exception: Table 'proyectorenap.vw_deptos_regiones' doesn't exist in C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\xampp\htdocs\proyectos\renap\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\proyectos\renap\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\proyectos\renap\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\proyectos\renap\app\Controllers\ControladorDepartamentos.php(12): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(932): App\Controllers\ControladorDepartamentos->cargarDepartamentos()
+#8 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorDepartamentos))
+#9 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\proyectos\renap\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2025-09-02 16:10:08 --> Table 'proyectorenap.vw_deptos_regiones' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *
+FROM `vw_deptos_regiones`
+ORDER BY `cod_depto`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `vw_deptos_regiones`
+ORDER BY `cod_depto`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `vw_deptos_regiones`
+ORDER BY `cod_depto`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `vw_deptos_regiones`
+ORDER BY `cod_depto`', [], false)
+ 5 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\ControladorDepartamentos.php(12): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorDepartamentos->cargarDepartamentos()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorDepartamentos))
+10 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-02 16:11:21 --> mysqli_sql_exception: Table 'proyectorenap.vw_deptos_regiones' doesn't exist in C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\xampp\htdocs\proyectos\renap\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\proyectos\renap\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\proyectos\renap\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\proyectos\renap\app\Controllers\ControladorDepartamentos.php(12): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(932): App\Controllers\ControladorDepartamentos->cargarDepartamentos()
+#8 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorDepartamentos))
+#9 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\proyectos\renap\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2025-09-02 16:11:21 --> Table 'proyectorenap.vw_deptos_regiones' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *
+FROM `vw_deptos_regiones`
+ORDER BY `cod_depto`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `vw_deptos_regiones`
+ORDER BY `cod_depto`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `vw_deptos_regiones`
+ORDER BY `cod_depto`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `vw_deptos_regiones`
+ORDER BY `cod_depto`', [], false)
+ 5 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\ControladorDepartamentos.php(12): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorDepartamentos->cargarDepartamentos()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorDepartamentos))
+10 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-02 16:11:22 --> mysqli_sql_exception: Table 'proyectorenap.vw_deptos_regiones' doesn't exist in C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\xampp\htdocs\proyectos\renap\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\proyectos\renap\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\proyectos\renap\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\proyectos\renap\app\Controllers\ControladorDepartamentos.php(12): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(932): App\Controllers\ControladorDepartamentos->cargarDepartamentos()
+#8 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorDepartamentos))
+#9 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\proyectos\renap\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2025-09-02 16:11:22 --> Table 'proyectorenap.vw_deptos_regiones' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *
+FROM `vw_deptos_regiones`
+ORDER BY `cod_depto`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `vw_deptos_regiones`
+ORDER BY `cod_depto`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `vw_deptos_regiones`
+ORDER BY `cod_depto`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `vw_deptos_regiones`
+ORDER BY `cod_depto`', [], false)
+ 5 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\ControladorDepartamentos.php(12): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorDepartamentos->cargarDepartamentos()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorDepartamentos))
+10 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-02 16:11:24 --> mysqli_sql_exception: Table 'proyectorenap.vw_deptos_regiones' doesn't exist in C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\xampp\htdocs\proyectos\renap\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\proyectos\renap\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\proyectos\renap\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\proyectos\renap\app\Controllers\ControladorDepartamentos.php(12): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(932): App\Controllers\ControladorDepartamentos->cargarDepartamentos()
+#8 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorDepartamentos))
+#9 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\proyectos\renap\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2025-09-02 16:11:24 --> Table 'proyectorenap.vw_deptos_regiones' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *
+FROM `vw_deptos_regiones`
+ORDER BY `cod_depto`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `vw_deptos_regiones`
+ORDER BY `cod_depto`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `vw_deptos_regiones`
+ORDER BY `cod_depto`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `vw_deptos_regiones`
+ORDER BY `cod_depto`', [], false)
+ 5 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\ControladorDepartamentos.php(12): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorDepartamentos->cargarDepartamentos()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorDepartamentos))
+10 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-02 16:17:29 --> Undefined array key "nombre_municipio"
+in APPPATH\Views\municipios.php on line 84.
+ 1 APPPATH\Views\municipios.php(84): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nombre_municipio"', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\municipios.php', 84)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\municipios.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('municipios', [], true)
+ 5 APPPATH\Controllers\ControladorMunicipios.php(11): view('municipios', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorMunicipios->verMunicipios()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorMunicipios))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-02 16:43:09 --> mysqli_sql_exception: Unknown column 'ciudadanos.cod_muni' in 'on clause' in C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `ciudada...', 0)
+#1 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ciudada...')
+#2 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ciudada...')
+#3 C:\xampp\htdocs\proyectos\renap\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `ciudada...', Array, false)
+#4 C:\xampp\htdocs\proyectos\renap\app\Controllers\ControladorCiudadanos.php(13): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(932): App\Controllers\ControladorCiudadanos->verCiudadanos()
+#6 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorCiudadanos))
+#7 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\proyectos\renap\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-09-02 16:43:09 --> Unknown column 'ciudadanos.cod_muni' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `ciudadanos`.*, `municipios`.`nombre` as `nombre_municipio`
+FROM `ciudadanos`
+LEFT JOIN `municipios` ON `ciudadanos`.`cod_muni` = `municipios`.`cod_muni`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ciudadanos`.*, `municipios`.`nombre` as `nombre_municipio`
+FROM `ciudadanos`
+LEFT JOIN `municipios` ON `ciudadanos`.`cod_muni` = `municipios`.`cod_muni`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ciudadanos`.*, `municipios`.`nombre` as `nombre_municipio`
+FROM `ciudadanos`
+LEFT JOIN `municipios` ON `ciudadanos`.`cod_muni` = `municipios`.`cod_muni`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `ciudadanos`.*, `municipios`.`nombre` as `nombre_municipio`
+FROM `ciudadanos`
+LEFT JOIN `municipios` ON `ciudadanos`.`cod_muni` = `municipios`.`cod_muni`', [], false)
+ 5 APPPATH\Controllers\ControladorCiudadanos.php(13): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorCiudadanos->verCiudadanos()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorCiudadanos))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-02 16:44:05 --> mysqli_sql_exception: Unknown column 'ciudadanos.cod_muni' in 'on clause' in C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `ciudada...', 0)
+#1 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ciudada...')
+#2 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ciudada...')
+#3 C:\xampp\htdocs\proyectos\renap\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `ciudada...', Array, false)
+#4 C:\xampp\htdocs\proyectos\renap\app\Controllers\ControladorCiudadanos.php(13): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(932): App\Controllers\ControladorCiudadanos->verCiudadanos()
+#6 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorCiudadanos))
+#7 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\proyectos\renap\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-09-02 16:44:05 --> Unknown column 'ciudadanos.cod_muni' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `ciudadanos`.*, `municipios`.`nombre` as `nombre_municipio`
+FROM `ciudadanos`
+LEFT JOIN `municipios` ON `ciudadanos`.`cod_muni` = `municipios`.`cod_muni`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ciudadanos`.*, `municipios`.`nombre` as `nombre_municipio`
+FROM `ciudadanos`
+LEFT JOIN `municipios` ON `ciudadanos`.`cod_muni` = `municipios`.`cod_muni`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ciudadanos`.*, `municipios`.`nombre` as `nombre_municipio`
+FROM `ciudadanos`
+LEFT JOIN `municipios` ON `ciudadanos`.`cod_muni` = `municipios`.`cod_muni`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `ciudadanos`.*, `municipios`.`nombre` as `nombre_municipio`
+FROM `ciudadanos`
+LEFT JOIN `municipios` ON `ciudadanos`.`cod_muni` = `municipios`.`cod_muni`', [], false)
+ 5 APPPATH\Controllers\ControladorCiudadanos.php(13): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorCiudadanos->verCiudadanos()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorCiudadanos))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

@@ -1,0 +1,205 @@
+ERROR - 2023-08-16 00:01:54 --> mysqli_sql_exception: Unknown column 'cod_nivel_acad' in 'where clause' in C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\xampp\htdocs\proyectos\renap\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\proyectos\renap\system\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\proyectos\renap\system\BaseModel.php(656): CodeIgniter\Model->doFirst()
+#6 C:\xampp\htdocs\proyectos\renap\app\Controllers\ControladorMunicipios.php(35): CodeIgniter\BaseModel->first()
+#7 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(932): App\Controllers\ControladorMunicipios->localizarMunicipio('99999')
+#8 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorMunicipios))
+#9 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\proyectos\renap\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2023-08-16 00:01:54 --> Unknown column 'cod_nivel_acad' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT *
+FROM `municipios`
+WHERE `cod_nivel_acad` = \'99999\'
+ LIMIT 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `municipios`
+WHERE `cod_nivel_acad` = \'99999\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `municipios`
+WHERE `cod_nivel_acad` = \'99999\'
+ LIMIT 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `municipios`
+WHERE `cod_nivel_acad` = :cod_nivel_acad:
+ LIMIT 1', [...], false)
+ 5 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 7 APPPATH\Controllers\ControladorMunicipios.php(35): CodeIgniter\BaseModel->first()
+ 8 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorMunicipios->localizarMunicipio('99999')
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorMunicipios))
+10 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-16 00:05:36 --> Invalid file: "frm_actualizarMunicipio.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('frm_actualizarMunicipio.php')
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('frm_actualizarMunicipio', [], true)
+ 3 APPPATH\Controllers\ControladorMunicipios.php(36): view('frm_actualizarMunicipio', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorMunicipios->localizarMunicipio('99999')
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorMunicipios))
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-16 00:06:09 --> Undefined variable $datosNivel
+in APPPATH\Views\frm_actualizarMunicipio.php on line 19.
+ 1 APPPATH\Views\frm_actualizarMunicipio.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $datosNivel', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\frm_actualizarMunicipio.php', 19)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\frm_actualizarMunicipio.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('frm_actualizarMunicipio', [], true)
+ 5 APPPATH\Controllers\ControladorMunicipios.php(36): view('frm_actualizarMunicipio', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorMunicipios->localizarMunicipio('99999')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorMunicipios))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-16 00:07:34 --> Undefined variable $datosNivel
+in APPPATH\Views\frm_actualizarMunicipio.php on line 19.
+ 1 APPPATH\Views\frm_actualizarMunicipio.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $datosNivel', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\frm_actualizarMunicipio.php', 19)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\frm_actualizarMunicipio.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('frm_actualizarMunicipio', [], true)
+ 5 APPPATH\Controllers\ControladorMunicipios.php(36): view('frm_actualizarMunicipio', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorMunicipios->localizarMunicipio('99999')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorMunicipios))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-08-16 00:13:38 --> mysqli_sql_exception: Duplicate entry '9' for key 'PRIMARY' in C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `ni...', 0)
+#1 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ni...')
+#2 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ni...')
+#3 C:\xampp\htdocs\proyectos\renap\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ni...', Array, false)
+#4 C:\xampp\htdocs\proyectos\renap\system\Model.php(330): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\xampp\htdocs\proyectos\renap\system\BaseModel.php(782): CodeIgniter\Model->doInsert(Array)
+#6 C:\xampp\htdocs\proyectos\renap\system\Model.php(730): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\xampp\htdocs\proyectos\renap\app\Controllers\ControladorNivelesAcad.php(24): CodeIgniter\Model->insert(Array)
+#8 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(932): App\Controllers\ControladorNivelesAcad->guardarNivel()
+#9 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorNivelesAcad))
+#10 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\proyectos\renap\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2023-08-16 00:13:38 --> Duplicate entry '9' for key 'PRIMARY'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `nivelesacademicos` (`cod_nivel_acad`, `nombre`, `descripcion`) VALUES (\'9\', \'Capital\', \'Región X\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `nivelesacademicos` (`cod_nivel_acad`, `nombre`, `descripcion`) VALUES (\'9\', \'Capital\', \'Región X\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `nivelesacademicos` (`cod_nivel_acad`, `nombre`, `descripcion`) VALUES (\'9\', \'Capital\', \'Región X\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `nivelesacademicos` (`cod_nivel_acad`, `nombre`, `descripcion`) VALUES (:cod_nivel_acad:, :nombre:, :descripcion:)', [...], false)
+ 5 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(782): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(730): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\ControladorNivelesAcad.php(24): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorNivelesAcad->guardarNivel()
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorNivelesAcad))
+11 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-16 00:24:13 --> Undefined variable $datosNivel
+in APPPATH\Views\frm_actualizarNivel.php on line 19.
+ 1 APPPATH\Views\frm_actualizarNivel.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $datosNivel', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\frm_actualizarNivel.php', 19)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\frm_actualizarNivel.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('frm_actualizarNivel', [], true)
+ 5 APPPATH\Controllers\ControladorRegion.php(35): view('frm_actualizarNivel', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorRegion->localizarRegion('9')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorRegion))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-16 00:24:46 --> Undefined variable $datosNivel
+in APPPATH\Views\frm_actualizarNivel.php on line 19.
+ 1 APPPATH\Views\frm_actualizarNivel.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $datosNivel', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\frm_actualizarNivel.php', 19)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\frm_actualizarNivel.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('frm_actualizarNivel', [], true)
+ 5 APPPATH\Controllers\ControladorRegion.php(35): view('frm_actualizarNivel', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorRegion->localizarRegion('9')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorRegion))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-16 00:24:50 --> Undefined variable $datosNivel
+in APPPATH\Views\frm_actualizarNivel.php on line 19.
+ 1 APPPATH\Views\frm_actualizarNivel.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $datosNivel', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\frm_actualizarNivel.php', 19)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\frm_actualizarNivel.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('frm_actualizarNivel', [], true)
+ 5 APPPATH\Controllers\ControladorRegion.php(35): view('frm_actualizarNivel', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorRegion->localizarRegion('9')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorRegion))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-16 00:25:14 --> Undefined variable $datosNivel
+in APPPATH\Views\frm_actualizarNivel.php on line 19.
+ 1 APPPATH\Views\frm_actualizarNivel.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $datosNivel', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\frm_actualizarNivel.php', 19)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\frm_actualizarNivel.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('frm_actualizarNivel', [], true)
+ 5 APPPATH\Controllers\ControladorRegion.php(35): view('frm_actualizarNivel', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorRegion->localizarRegion('9')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorRegion))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-16 00:39:45 --> Invalid file: "frm_actualizarDepartamento.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('frm_actualizarDepartamento.php')
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('frm_actualizarDepartamento', [], true)
+ 3 APPPATH\Controllers\ControladorDepartamentos.php(47): view('frm_actualizarDepartamento', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorDepartamentos->localizarDepto('23')
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorDepartamentos))
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-16 00:42:23 --> Undefined array key "nombre"
+in APPPATH\Views\frm_actualizarDepartamento.php on line 23.
+ 1 APPPATH\Views\frm_actualizarDepartamento.php(23): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nombre"', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\frm_actualizarDepartamento.php', 23)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\frm_actualizarDepartamento.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('frm_actualizarDepartamento', [], true)
+ 5 APPPATH\Controllers\ControladorDepartamentos.php(47): view('frm_actualizarDepartamento', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorDepartamentos->localizarDepto('23')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorDepartamentos))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-16 00:43:25 --> Undefined array key "nombre"
+in APPPATH\Views\frm_actualizarDepartamento.php on line 23.
+ 1 APPPATH\Views\frm_actualizarDepartamento.php(23): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nombre"', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\frm_actualizarDepartamento.php', 23)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\frm_actualizarDepartamento.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('frm_actualizarDepartamento', [], true)
+ 5 APPPATH\Controllers\ControladorDepartamentos.php(47): view('frm_actualizarDepartamento', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorDepartamentos->localizarDepto('23')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorDepartamentos))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-16 00:45:00 --> Undefined array key "nombre_Depto"
+in APPPATH\Views\frm_actualizarDepartamento.php on line 23.
+ 1 APPPATH\Views\frm_actualizarDepartamento.php(23): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nombre_Depto"', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\frm_actualizarDepartamento.php', 23)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\frm_actualizarDepartamento.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('frm_actualizarDepartamento', [], true)
+ 5 APPPATH\Controllers\ControladorDepartamentos.php(47): view('frm_actualizarDepartamento', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorDepartamentos->localizarDepto('23')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorDepartamentos))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-16 01:40:54 --> Invalid file: "frm_actualizarCiudadano.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('frm_actualizarCiudadano.php')
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('frm_actualizarCiudadano', [], true)
+ 3 APPPATH\Controllers\ControladorCiudadanos.php(53): view('frm_actualizarCiudadano', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorCiudadanos->localizarCiudadano('2988217610101')
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorCiudadanos))
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-16 01:55:32 --> Undefined variable $resultadoRegion
+in APPPATH\Views\vista_menu.php on line 62.
+ 1 APPPATH\Views\vista_menu.php(62): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $resultadoRegion', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\vista_menu.php', 62)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\vista_menu.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('vista_menu', [], true)
+ 5 APPPATH\Controllers\Home.php(9): view('vista_menu')
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

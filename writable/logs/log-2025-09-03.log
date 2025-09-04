@@ -1,0 +1,11 @@
+CRITICAL - 2025-09-03 19:18:54 --> Undefined array key "nombre_depto"
+in APPPATH\Views\frm_actualizarDepartamento.php on line 23.
+ 1 APPPATH\Views\frm_actualizarDepartamento.php(23): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nombre_depto"', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\frm_actualizarDepartamento.php', 23)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\frm_actualizarDepartamento.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('frm_actualizarDepartamento', [], true)
+ 5 APPPATH\Controllers\ControladorDepartamentos.php(47): view('frm_actualizarDepartamento', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorDepartamentos->localizarDepto('1')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorDepartamentos))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

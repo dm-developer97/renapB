@@ -1,0 +1,428 @@
+ERROR - 2023-08-14 00:16:48 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root@localhost'@'localhost' (using password: NO) in C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php:173
+Stack trace:
+#0 C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php(173): mysqli->real_connect('localhost', 'root@localhost', Object(SensitiveParameterValue), 'proyectorenap', 3306, '', 0)
+#1 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\proyectos\renap\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\proyectos\renap\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\proyectos\renap\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\proyectos\renap\app\Controllers\controladorRegion.php(9): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(932): App\Controllers\controladorRegion->verRegiones()
+#8 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controladorRegion))
+#9 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\proyectos\renap\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: NO) in C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\proyectos\renap\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\proyectos\renap\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\proyectos\renap\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\proyectos\renap\app\Controllers\controladorRegion.php(9): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(932): App\Controllers\controladorRegion->verRegiones()
+#7 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controladorRegion))
+#8 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\proyectos\renap\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-08-14 00:16:48 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: NO)
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `regiones`', [], false)
+ 3 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\controladorRegion.php(9): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\controladorRegion->verRegiones()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controladorRegion))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-08-14 00:17:11 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root@localhost'@'localhost' (using password: NO) in C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php:173
+Stack trace:
+#0 C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php(173): mysqli->real_connect('localhost', 'root@localhost', Object(SensitiveParameterValue), 'proyectorenap', 3306, '', 0)
+#1 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\proyectos\renap\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\proyectos\renap\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\proyectos\renap\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\proyectos\renap\app\Controllers\controladorRegion.php(9): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(932): App\Controllers\controladorRegion->verRegiones()
+#8 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controladorRegion))
+#9 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\proyectos\renap\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: NO) in C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\proyectos\renap\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\proyectos\renap\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\proyectos\renap\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\proyectos\renap\app\Controllers\controladorRegion.php(9): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(932): App\Controllers\controladorRegion->verRegiones()
+#7 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controladorRegion))
+#8 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\proyectos\renap\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-08-14 00:17:11 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: NO)
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `regiones`', [], false)
+ 3 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\controladorRegion.php(9): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\controladorRegion->verRegiones()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controladorRegion))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-08-14 00:18:15 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root@localhost'@'localhost' (using password: NO) in C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php:173
+Stack trace:
+#0 C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php(173): mysqli->real_connect('localhost', 'root@localhost', Object(SensitiveParameterValue), 'proyectorenap', 3306, '', 0)
+#1 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\proyectos\renap\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\proyectos\renap\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\proyectos\renap\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\proyectos\renap\app\Controllers\controladorRegion.php(9): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(932): App\Controllers\controladorRegion->verRegiones()
+#8 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controladorRegion))
+#9 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\proyectos\renap\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: NO) in C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\proyectos\renap\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\proyectos\renap\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\proyectos\renap\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\proyectos\renap\app\Controllers\controladorRegion.php(9): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(932): App\Controllers\controladorRegion->verRegiones()
+#7 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controladorRegion))
+#8 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\proyectos\renap\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-08-14 00:18:15 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: NO)
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `regiones`', [], false)
+ 3 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\controladorRegion.php(9): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\controladorRegion->verRegiones()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controladorRegion))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-08-14 00:18:42 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root@localhost'@'localhost' (using password: NO) in C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php:173
+Stack trace:
+#0 C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php(173): mysqli->real_connect('localhost', 'root@localhost', Object(SensitiveParameterValue), 'proyectorenap', 3306, '', 0)
+#1 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\proyectos\renap\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\proyectos\renap\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\proyectos\renap\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\proyectos\renap\app\Controllers\controladorRegion.php(9): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(932): App\Controllers\controladorRegion->verRegiones()
+#8 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controladorRegion))
+#9 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\proyectos\renap\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: NO) in C:\xampp\htdocs\proyectos\renap\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\proyectos\renap\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\proyectos\renap\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\proyectos\renap\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\proyectos\renap\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\proyectos\renap\app\Controllers\controladorRegion.php(9): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(932): App\Controllers\controladorRegion->verRegiones()
+#7 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controladorRegion))
+#8 C:\xampp\htdocs\proyectos\renap\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\proyectos\renap\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-08-14 00:18:42 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: NO)
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `regiones`', [], false)
+ 3 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\controladorRegion.php(9): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\controladorRegion->verRegiones()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controladorRegion))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-14 00:19:09 --> Undefined variable $reguistros
+in APPPATH\Views\regiones.php on line 25.
+ 1 APPPATH\Views\regiones.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $reguistros', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\regiones.php', 25)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\regiones.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('regiones', [], true)
+ 5 APPPATH\Controllers\controladorRegion.php(10): view('regiones', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\controladorRegion->verRegiones()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controladorRegion))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-14 00:20:12 --> Undefined variable $reguistros
+in APPPATH\Views\regiones.php on line 25.
+ 1 APPPATH\Views\regiones.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $reguistros', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\regiones.php', 25)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\regiones.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('regiones', [], true)
+ 5 APPPATH\Controllers\controladorRegion.php(10): view('regiones', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\controladorRegion->verRegiones()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controladorRegion))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-14 00:28:02 --> Undefined variable $reguistros
+in APPPATH\Views\regiones.php on line 25.
+ 1 APPPATH\Views\regiones.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $reguistros', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\regiones.php', 25)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\regiones.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('regiones', [], true)
+ 5 APPPATH\Controllers\controladorRegion.php(10): view('regiones', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\controladorRegion->verRegiones()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controladorRegion))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-14 00:31:05 --> Undefined variable $reguistros
+in APPPATH\Views\regiones.php on line 25.
+ 1 APPPATH\Views\regiones.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $reguistros', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\regiones.php', 25)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\regiones.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('regiones', [], true)
+ 5 APPPATH\Controllers\controladorRegion.php(10): view('regiones', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\controladorRegion->verRegiones()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controladorRegion))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-14 00:33:02 --> Invalid file: "consula.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('consula.php')
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('consula', [], true)
+ 3 APPPATH\Controllers\Home.php(9): view('consula')
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-14 00:33:08 --> Invalid file: "consula.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('consula.php')
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('consula', [], true)
+ 3 APPPATH\Controllers\Home.php(9): view('consula')
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-14 00:33:44 --> Invalid file: "consula.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('consula.php')
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('consula', [], true)
+ 3 APPPATH\Controllers\Home.php(9): view('consula')
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-14 00:34:32 --> Invalid file: "consula.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('consula.php')
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('consula', [], true)
+ 3 APPPATH\Controllers\Home.php(9): view('consula')
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-14 00:34:34 --> Invalid file: "consula.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('consula.php')
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('consula', [], true)
+ 3 APPPATH\Controllers\Home.php(9): view('consula')
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-14 00:35:57 --> Invalid file: "consula.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('consula.php')
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('consula', [], true)
+ 3 APPPATH\Controllers\Home.php(9): view('consula')
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-14 00:36:19 --> Invalid file: "consula.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('consula.php')
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('consula', [], true)
+ 3 APPPATH\Controllers\Home.php(9): view('consula')
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-14 00:39:17 --> Invalid file: "consula.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('consula.php')
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('consula', [], true)
+ 3 APPPATH\Controllers\Home.php(9): view('consula')
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-14 00:39:22 --> Undefined variable $reguistros
+in APPPATH\Views\regiones.php on line 25.
+ 1 APPPATH\Views\regiones.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $reguistros', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\regiones.php', 25)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\regiones.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('regiones', [], true)
+ 5 APPPATH\Controllers\ControladorRegion.php(10): view('regiones', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorRegion->verRegiones()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorRegion))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-14 00:39:22 --> Undefined variable $reguistros
+in APPPATH\Views\regiones.php on line 25.
+ 1 APPPATH\Views\regiones.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $reguistros', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\regiones.php', 25)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\regiones.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('regiones', [], true)
+ 5 APPPATH\Controllers\ControladorRegion.php(10): view('regiones', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorRegion->verRegiones()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorRegion))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-14 00:40:17 --> Invalid file: "consula.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('consula.php')
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('consula', [], true)
+ 3 APPPATH\Controllers\Home.php(9): view('consula')
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-14 00:43:11 --> Invalid file: "consula.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('consula.php')
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('consula', [], true)
+ 3 APPPATH\Controllers\Home.php(9): view('consula')
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-14 00:46:10 --> Undefined variable $reguistros
+in APPPATH\Views\regiones.php on line 25.
+ 1 APPPATH\Views\regiones.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $reguistros', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\regiones.php', 25)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\regiones.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('regiones', [], true)
+ 5 APPPATH\Controllers\ControladorRegion.php(10): view('regiones', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorRegion->verRegiones()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorRegion))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-14 00:46:10 --> Undefined variable $reguistros
+in APPPATH\Views\regiones.php on line 25.
+ 1 APPPATH\Views\regiones.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $reguistros', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\regiones.php', 25)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\regiones.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('regiones', [], true)
+ 5 APPPATH\Controllers\ControladorRegion.php(10): view('regiones', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorRegion->verRegiones()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorRegion))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-14 00:47:50 --> Undefined variable $reguistros
+in APPPATH\Views\regiones.php on line 25.
+ 1 APPPATH\Views\regiones.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $reguistros', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\regiones.php', 25)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\regiones.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('regiones', [], true)
+ 5 APPPATH\Controllers\ControladorRegion.php(10): view('regiones', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorRegion->verRegiones()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorRegion))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-14 00:49:59 --> Undefined variable $reguistros
+in APPPATH\Views\regiones.php on line 25.
+ 1 APPPATH\Views\regiones.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $reguistros', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\regiones.php', 25)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\regiones.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('regiones', [], true)
+ 5 APPPATH\Controllers\ControladorRegion.php(10): view('regiones', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorRegion->verRegiones()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorRegion))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-14 00:51:18 --> Undefined variable $reguistros
+in APPPATH\Views\regiones.php on line 25.
+ 1 APPPATH\Views\regiones.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $reguistros', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\regiones.php', 25)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\regiones.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('regiones', [], true)
+ 5 APPPATH\Controllers\ControladorRegion.php(10): view('regiones', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorRegion->verRegiones()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorRegion))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-14 00:53:29 --> Undefined variable $registros
+in APPPATH\Views\regiones.php on line 25.
+ 1 APPPATH\Views\regiones.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $registros', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\regiones.php', 25)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\regiones.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('regiones', [], true)
+ 5 APPPATH\Controllers\ControladorRegion.php(10): view('regiones', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorRegion->verRegiones()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorRegion))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-14 00:58:23 --> Invalid file: "consula.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('consula.php')
+ 2 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('consula', [], true)
+ 3 APPPATH\Controllers\Home.php(9): view('consula')
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-14 02:04:07 --> Undefined array key "cod_region"
+in APPPATH\Views\nivelesAcad.php on line 23.
+ 1 APPPATH\Views\nivelesAcad.php(23): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cod_region"', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\nivelesAcad.php', 23)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\nivelesAcad.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('nivelesAcad', [], true)
+ 5 APPPATH\Controllers\ControladorNivelesAcad.php(11): view('nivelesAcad', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorNivelesAcad->verNiveles()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorNivelesAcad))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-14 02:34:54 --> Undefined array key "cod_municipio"
+in APPPATH\Views\ciudadanos.php on line 40.
+ 1 APPPATH\Views\ciudadanos.php(40): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cod_municipio"', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\ciudadanos.php', 40)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\ciudadanos.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('ciudadanos', [], true)
+ 5 APPPATH\Controllers\ControladorCiudadanos.php(11): view('ciudadanos', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorCiudadanos->verCiudadanos()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorCiudadanos))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-14 02:35:10 --> Undefined array key "contraseña"
+in APPPATH\Views\ciudadanos.php on line 41.
+ 1 APPPATH\Views\ciudadanos.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "contraseña"', 'C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\ciudadanos.php', 41)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\proyectos\\renap\\app\\Views\\ciudadanos.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1176): CodeIgniter\View\View->render('ciudadanos', [], true)
+ 5 APPPATH\Controllers\ControladorCiudadanos.php(11): view('ciudadanos', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\ControladorCiudadanos->verCiudadanos()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorCiudadanos))
+ 8 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
